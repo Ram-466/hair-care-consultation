@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hair Care Consultation</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div class="container">
+        <div class="progress">
+            <div class="progress-bar" id="progressBar"></div>
+        </div>
+
+        <!-- Step 1: Hair Type -->
+        <div class="step active" id="step1">
+            <h1>Hair Care Consultation</h1>
+            <p class="subtitle">Let's find the perfect hair care routine for you</p>
+            <h2>What's your hair type?</h2>
+            <div class="options" id="hairTypeOptions">
+                <div class="option" data-value="straight">
+                    <h3>Straight Hair</h3>
+                    <p>Hair that lies flat without waves or curls</p>
+                </div>
+                <div class="option" data-value="wavy">
+                    <h3>Wavy Hair</h3>
+                    <p>Hair with gentle S-shaped waves</p>
+                </div>
+                <div class="option" data-value="curly">
+                    <h3>Curly Hair</h3>
+                    <p>Hair with defined spiral curls</p>
+                </div>
+                <div class="option" data-value="coily">
+                    <h3>Coily/Kinky Hair</h3>
+                    <p>Hair with tight coils or zig-zag patterns</p>
+                </div>
+            </div>
+            <button class="btn" id="nextStep1" disabled>Next</button>
+        </div>
+
+        <!-- Step 2: Hair Problems -->
+        <div class="step" id="step2">
+            <h2>What hair concerns do you have?</h2>
+            <p class="subtitle">Select all that apply</p>
+            <div class="checkbox-group" id="problemOptions">
+                <label class="checkbox-option">
+                    <input type="checkbox" value="dryness">
+                    <span>Dryness & Dehydration</span>
+                </label>
+                <label class="checkbox-option">
+                    <input type="checkbox" value="oiliness">
+                    <span>Oily Scalp & Hair</span>
+                </label>
+                <label class="checkbox-option">
+                    <input type="checkbox" value="dandruff">
+                    <span>Dandruff & Flakiness</span>
+                </label>
+                <label class="checkbox-option">
+                    <input type="checkbox" value="frizz">
+                    <span>Frizz & Flyaways</span>
+                </label>
+                <label class="checkbox-option">
+                    <input type="checkbox" value="thinning">
+                    <span>Hair Thinning & Loss</span>
+                </label>
+                <label class="checkbox-option">
+                    <input type="checkbox" value="damage">
+                    <span>Damage & Breakage</span>
+                </label>
+                <label class="checkbox-option">
+                    <input type="checkbox" value="dullness">
+                    <span>Dullness & Lack of Shine</span>
+                </label>
+            </div>
+            <button class="btn back-btn" onclick="goToStep(1)">Back</button>
+            <button class="btn" id="getResults" disabled>Get My Results</button>
+        </div>
+
+        <!-- Step 3: Results -->
+        <div class="step" id="step3">
+            <div class="results" id="resultsContainer"></div>
+            <button class="btn" onclick="location.reload()">Start Over</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
